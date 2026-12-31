@@ -9,15 +9,16 @@
 </head>
 
 <body>
-    <nav class="page-nav chicago-nav" aria-label="Navegación">
-        <a class="chicago-nav__brand" href="index.html" aria-label="Inicio">
+    <header class="page-nav chicago-nav">
+        <a class="chicago-nav__brand" href="index.html" aria-label="Volver al inicio">
             <img src="assets/logo-ingles.jpeg" alt="Chicago English School">
         </a>
-        <div class="chicago-nav__links">
+        <nav class="chicago-nav__links" aria-label="Cambiar clase">
+            <a href="index.html">Inicio</a>
             <a href="chicago.html" aria-current="page">Chicago</a>
             <a href="mate.html">MATE+</a>
-        </div>
-    </nav>
+        </nav>
+    </header>
     <svg xmlns="http://www.w3.org/2000/svg" class="svg-library"
         aria-hidden="true">
         <defs>
@@ -68,28 +69,20 @@
         </defs>
     </svg>
     <main class="poster chicago">
-        <section class="chicago-carousel" aria-label="Conoce Chicago Kids" aria-roledescription="carrusel">
-            <div class="chicago-carousel__slides">
-                <div class="chicago-carousel__slide is-active" role="group" aria-roledescription="diapositiva"
-                    aria-label="1 de 2">
-                    <img src="assets/chicago-kids-banner.jpeg"
-                        alt="Chicago Kids: inglés para niños de 5 a 12 años">
+        <section class="content-carousel chicago-carousel" aria-label="Promociones de Chicago" aria-roledescription="carrusel">
+            <div class="carousel-slides">
+                <div class="carousel-slide is-active" role="group" aria-roledescription="diapositiva" aria-label="1 de 2">
+                    <img src="assets/chicago-hero-banner.png" alt="Chicago English School: aprende inglés para cada etapa de tu vida">
                 </div>
-                <div class="chicago-carousel__slide" role="group" aria-roledescription="diapositiva"
-                    aria-label="2 de 2" aria-hidden="true">
-                    <img src="assets/chicago-students-banner.jpeg"
-                        alt="Estudiantes de Chicago Kids aprendiendo inglés de forma divertida">
+                <div class="carousel-slide" role="group" aria-roledescription="diapositiva" aria-label="2 de 2" aria-hidden="true">
+                    <img src="assets/chicago-students-banner.jpeg" alt="Estudiantes aprendiendo inglés">
                 </div>
             </div>
-            <button class="chicago-carousel__arrow chicago-carousel__arrow--prev" type="button"
-                aria-label="Mostrar banner anterior">‹</button>
-            <button class="chicago-carousel__arrow chicago-carousel__arrow--next" type="button"
-                aria-label="Mostrar banner siguiente">›</button>
-            <div class="chicago-carousel__dots" aria-label="Elegir banner">
-                <button class="chicago-carousel__dot is-active" type="button" aria-label="Mostrar banner 1"
-                    aria-pressed="true" data-slide="0"></button>
-                <button class="chicago-carousel__dot" type="button" aria-label="Mostrar banner 2"
-                    aria-pressed="false" data-slide="1"></button>
+            <button class="carousel-arrow carousel-arrow--prev" type="button" aria-label="Banner anterior">‹</button>
+            <button class="carousel-arrow carousel-arrow--next" type="button" aria-label="Banner siguiente">›</button>
+            <div class="carousel-dots" aria-label="Elegir banner">
+                <button class="carousel-dot is-active" type="button" aria-label="Mostrar banner 1" aria-pressed="true" data-slide="0"></button>
+                <button class="carousel-dot" type="button" aria-label="Mostrar banner 2" aria-pressed="false" data-slide="1"></button>
             </div>
         </section>
         <section class="levels">
@@ -140,14 +133,6 @@
                     mundo.</p>
             </div><img src="assets/pasaporte.png" alt="Pasaporte y avión">
         </section>
-        <section class="kids-banner">
-            <img src="assets/chicago-kids-banner.jpeg" alt="Inglés para niños de 5 a 12 años en Chicago Kids">
-        </section>
-        <section class="kids-question">
-            <div>
-                <p>¿Quieres que tu hijo<br>domine el inglés?</p><img src="assets/logo-ingles2.png" alt="Chicago Kids">
-            </div><img class="class-photo" src="assets/niños.png" alt="Niños aprendiendo en clase">
-        </section>
         <section class="contact">
             <h2>EMPIEZA <em>HOY</em></h2>
             <p>Estamos listos para ayudarte a alcanzar tus metas.</p>
@@ -158,59 +143,28 @@
                     alt="Chicago English School"><img class="kids-logo" src="assets/logo-ingles2.png"
                     alt="Chicago Kids"></div>
         </section>
+        <div class="map-slot">
+            <iframe class="map-frame" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3988.1215240550114!2d-78.65342282522175!3d-1.671057198313494!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x91d3a825e408c431%3A0x5202571d173f8bc0!2sPrimera%20Constituyente%202547%2C%20Riobamba!5e0!3m2!1ses!2sec!4v1798697336729!5m2!1ses!2sec" title="Chicago English School en Riobamba" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        
+        </div>
         <footer>
-            <div><svg class="icon" aria-hidden="true">
-                    <use href="#pin" />
-                </svg>
-                <p>Primera constituyente entre<br>España y García Moreno</p>
+            <div>
+                <svg class="icon" aria-hidden="true"><use href="#pin"/></svg>
+                <p><strong>Primera Constituyente</strong><br>Entre España y García Moreno</p>
             </div>
-            <div><svg class="icon" aria-hidden="true">
-                    <use href="#pin" />
-                </svg>
-                <p>Av. Lizarzaburu y<br>Av. Monseñor Leónidas Proaño</p>
+            <div>
+                <svg class="icon" aria-hidden="true"><use href="#pin"/></svg>
+                <p><strong>Av. Lizarzaburu</strong><br>Av. Monseñor Leónidas Proaño</p>
             </div>
+
         </footer>
     </main>
-    <script>
-        const carousel = document.querySelector(".chicago-carousel");
-        const slides = [...carousel.querySelectorAll(".chicago-carousel__slide")];
-        const dots = [...carousel.querySelectorAll(".chicago-carousel__dot")];
-        const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
-        let activeSlide = 0;
-        let autoplay;
+    <script src="carousel.js"></script>
 
-        function showSlide(index) {
-            activeSlide = (index + slides.length) % slides.length;
-            slides.forEach((slide, position) => {
-                const isActive = position === activeSlide;
-                slide.classList.toggle("is-active", isActive);
-                slide.setAttribute("aria-hidden", String(!isActive));
-                dots[position].classList.toggle("is-active", isActive);
-                dots[position].setAttribute("aria-pressed", String(isActive));
-            });
-        }
+    <div class="footer-bottom">
+        <p>&copy; 2026 Nicolas Rodriguez. Todos los derechos reservados.</p>
+        </div>
 
-        function startAutoplay() {
-            window.clearInterval(autoplay);
-            if (!reducedMotion.matches && !document.hidden && !carousel.matches(":hover")) {
-                autoplay = window.setInterval(() => showSlide(activeSlide + 1), 6000);
-            }
-        }
-
-        carousel.querySelector(".chicago-carousel__arrow--prev")
-            .addEventListener("click", () => { showSlide(activeSlide - 1); startAutoplay(); });
-        carousel.querySelector(".chicago-carousel__arrow--next")
-            .addEventListener("click", () => { showSlide(activeSlide + 1); startAutoplay(); });
-        dots.forEach((dot) => dot.addEventListener("click", () => {
-            showSlide(Number(dot.dataset.slide));
-            startAutoplay();
-        }));
-        carousel.addEventListener("mouseenter", () => window.clearInterval(autoplay));
-        carousel.addEventListener("mouseleave", startAutoplay);
-        document.addEventListener("visibilitychange", startAutoplay);
-        reducedMotion.addEventListener("change", startAutoplay);
-        startAutoplay();
-    </script>
 </body>
 
 </html>

@@ -912,6 +912,127 @@ footer p {
   min-height: 28cqw
 }
 
+.content-carousel {
+  height: 50cqw;
+  overflow: hidden;
+  background: #edf3fb
+}
+
+.carousel-slides,
+.carousel-slide {
+  width: 100%;
+  height: 100%
+}
+
+.carousel-slide {
+  display: none;
+  align-items: center;
+  justify-content: center
+}
+
+.carousel-slide.is-active {
+  display: flex
+}
+
+.carousel-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: #fff
+}
+
+.carousel-arrow {
+  position: absolute;
+  top: 50%;
+  z-index: 4;
+  width: 7cqw;
+  height: 7cqw;
+  border: 0;
+  border-radius: 50%;
+  background: #fff;
+  color: #0b3ea9;
+  font-size: 5cqw;
+  line-height: 5cqw;
+  cursor: pointer;
+  transform: translateY(-50%);
+  box-shadow: 0 .8cqw 2cqw #102a5738
+}
+
+.carousel-arrow--prev {
+  left: 2cqw
+}
+
+.carousel-arrow--next {
+  right: 2cqw
+}
+
+.carousel-dots {
+  position: absolute;
+  z-index: 5;
+  left: 50%;
+  bottom: 2cqw;
+  display: flex;
+  gap: 1.2cqw;
+  transform: translateX(-50%)
+}
+
+.carousel-dot {
+  width: 2cqw;
+  height: 2cqw;
+  padding: 0;
+  border: 1px solid #fff;
+  border-radius: 50%;
+  background: #ffffff80;
+  cursor: pointer
+}
+
+.carousel-dot.is-active {
+  background: #fff;
+  transform: scale(1.25)
+}
+
+.map-slot,
+.map-frame {
+  display: block;
+  width: 100%;
+  height: 28cqw
+}
+
+.map-slot {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px dashed #9bb0ce;
+  background: #eef3fa;
+  color: #173454;
+  font-size: 3cqw;
+  font-weight: 800
+}
+
+.map-frame {
+  border: 0
+}
+
+footer>div {
+  width: 50%
+}
+
+.homework-note,
+.admission-note {
+  color: #173454;
+  font-size: 3cqw;
+  font-family: Arial, Helvetica, sans-serif;
+  font-style: normal;
+  line-height: 1.25;
+  font-weight: 800
+}
+
+.admission-card>.admission-note {
+  background: #8213a2;
+  color: #fff;
+  font-size: 3.5cqw
+}
+
 @media print {
   body {
     background: #fff
@@ -2641,5 +2762,180 @@ footer p {
   .chicago .level,
   .chicago .program-grid>div {
     transition: none
+  }
+}
+
+/* --- Barra Inferior (Derechos de Autor) --- */
+.footer-bottom {
+  background-color: #1a1a1a;
+  color: #ffffff;
+  padding: 20px 20px;
+  text-align: center;
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px solid #333333;
+  color: #777777;
+  font-size: 14px;
+}
+
+.content-carousel {
+  height: auto;
+  aspect-ratio: 1542 / 768;
+}
+
+.chicago .content-carousel {
+  aspect-ratio: 1496 / 742;
+}
+
+.content-carousel .carousel-slide img {
+  object-fit: contain;
+}
+
+.carousel-arrow {
+  width: clamp(36px, 5vw, 58px);
+  height: clamp(36px, 5vw, 58px);
+  display: grid;
+  place-items: center;
+  font-size: clamp(24px, 3vw, 36px);
+  line-height: 1;
+}
+
+.carousel-dot {
+  width: clamp(10px, 1.5vw, 15px);
+  height: clamp(10px, 1.5vw, 15px);
+}
+
+.contact-row {
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+}
+
+.contact-row .whatsapp {
+  flex: 0 0 auto;
+  min-height: 58px;
+  gap: 12px;
+  padding: 12px 18px;
+  align-items: center;
+}
+
+.contact-row .whatsapp .icon {
+  display: block;
+  flex: 0 0 34px;
+  width: 34px;
+  height: 34px;
+}
+
+.contact-row .whatsapp span {
+  display: block;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.map-slot {
+  width: calc(100% - clamp(32px, 10vw, 144px));
+  max-width: 1200px;
+  height: auto;
+  min-height: 0;
+  aspect-ratio: 16 / 7;
+  margin: clamp(28px, 5vw, 64px) auto;
+  overflow: hidden;
+  border: 0;
+  border-radius: clamp(14px, 2vw, 24px);
+  background: #eaf0f8;
+  box-shadow: 0 12px 34px #102a5724;
+}
+
+.map-slot .map-frame {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  border: 0;
+}
+
+.footer-bottom {
+  margin-top: 0;
+  padding: 16px 20px;
+  color: #e7eefb;
+  background: #102e5c;
+  font-size: 13px;
+}
+
+@media (max-width: 760px) {
+  .map-slot {
+    aspect-ratio: 4 / 3;
+  }
+
+  .contact-row {
+    gap: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .content-carousel,
+  .chicago .content-carousel {
+    aspect-ratio: 1542 / 768;
+  }
+
+  .chicago .content-carousel {
+    aspect-ratio: 1496 / 742;
+  }
+
+  .contact-row {
+    gap: 12px;
+  }
+
+  .contact-row .whatsapp {
+    min-height: 52px;
+    gap: 8px;
+    padding: 10px 12px;
+    font-size: 13px;
+  }
+
+  .contact-row .whatsapp .icon {
+    flex-basis: 28px;
+    width: 28px;
+    height: 28px;
+  }
+
+  .chicago .contact-row>img,
+  .mate .contact-row>img {
+    width: 100px;
+    height: 90px;
+    object-fit: contain;
+  }
+
+  .chicago .contact-row>.kids-logo {
+    width: 74px;
+  }
+
+  .map-slot {
+    width: calc(100% - 28px);
+    aspect-ratio: 1 / 1;
+    margin: 24px auto;
+    border-radius: 14px;
+  }
+
+  .chicago footer,
+  .mate footer {
+    flex-wrap: wrap;
+    padding: 22px 10px;
+  }
+
+  .chicago footer>div,
+  .mate footer>div {
+    width: 50%;
+    padding: 8px 10px;
+  }
+}
+
+@media (max-width: 360px) {
+  .contact-row {
+    flex-direction: column;
+  }
+
+  .contact-row .whatsapp {
+    align-self: center;
   }
 }
