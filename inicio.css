@@ -130,9 +130,9 @@ main,
 
 @media (max-width: 600px) {
     .background-pattern {
-        width: 139%;
-        height: 139%;
-        transform: scale(0.72);
+        width: 167%;
+        height: 167%;
+        transform: scale(0.6);
         transform-origin: top left;
     }
 
@@ -157,7 +157,7 @@ main,
     }
 
     .program-button {
-        width: min(68vw, 245px);
+        width: clamp(160px, 48vw, 205px);
     }
 
     .program-options {
@@ -172,7 +172,7 @@ main,
     }
 
     .program-button {
-        width: min(70vw, 224px);
+        width: clamp(150px, 50vw, 175px);
     }
 }
 
