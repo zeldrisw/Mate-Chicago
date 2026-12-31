@@ -10,41 +10,45 @@
 </head>
 
 <body>
-    <header class="header">
-        <a class="brand-home" href="index.html" aria-label="Inicio">
-            <span>CHICAGO</span>
-            <b>ENGLISH SCHOOL</b>
-        </a>
-        <nav aria-label="Navegación principal">
-            <a href="chicago.html">Chicago</a>
-            <a href="mate.html">MATE+</a>
-        </nav>
-    </header>
+    <svg class="background-pattern" aria-hidden="true" focusable="false">
+        <defs>
+            <pattern id="school-doodles" width="220" height="210" patternUnits="userSpaceOnUse">
+                <g fill="none" stroke="#cbd1dc" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2">
+                    <path d="M22 38 55 25l32 13v43L55 68 22 81zM55 25v43m0-31 22 9m-22 5 22 9" />
+                    <path d="m130 34 48-18 7 8-48 53-13 5 4-14zM139 46l9 8m-17 1 8 8" />
+                    <circle cx="55" cy="145" r="27" />
+                    <path d="M34 132c12 5 23 4 33-5m-38 17c16-5 29 1 48 10m-32 15c4-8 7-16 7-24m8 25c-2-9-3-18 1-27m-9 58v10m-14 0h29" />
+                    <path d="m135 115 5 11 12 1-9 8 3 12-11-6-10 6 2-12-9-8 12-1z" />
+                    <path d="m173 151 3 7 8 1-6 5 2 8-7-4-7 4 2-8-6-5 8-1z" />
+                    <path d="M105 179q12-15 24 0v9q-12 9-24 0zm12-11v30m-12-12h24" />
+                </g>
+            </pattern>
+        </defs>
+        <rect width="100%" height="100%" fill="url(#school-doodles)" />
+    </svg>
 
     <main>
         <section class="choice" aria-label="Elige tu programa">
-            <a class="program-button mate-button" href="mate.html" aria-label="Ir a MATE+">
-                <img src="assets/mate-button.png" alt="Matemática, Física y Química - MATE+">
-            </a>
-            <a class="program-button chicago-button" href="chicago.html" aria-label="Ir a Chicago English School">
-                <img src="assets/chicago-button.png" alt="Aprende inglés y certifícate internacionalmente - Chicago English School">
-            </a>
+            <h1>Elige una opción</h1>
+            <div class="choice-divider" aria-hidden="true">
+                <span></span>
+                <svg viewBox="0 0 48 40">
+                    <path d="M24 2 2 12l22 10 18-8v10h4V12L24 2Zm-14 18v9c8 8 20 8 28 0v-9l-14 7-14-7Z" />
+                </svg>
+                <span></span>
+            </div>
+            <div class="program-options">
+                <a class="program-button chicago-button" href="chicago.html" aria-label="Ir a Chicago English School">
+                    <img src="assets/chicago-button.png" alt="Aprende inglés y certifícate internacionalmente - Chicago English School">
+                </a>
+                <a class="program-button mate-button" href="mate.html" aria-label="Ir a MATE+">
+                    <img src="assets/mate-button.png" alt="Matemática, Física y Química - MATE+">
+                </a>
+            </div>
         </section>
     </main>
 
-    <footer class="footer">
-        <div class="footer-locations">
-            <p><strong>Primera Constituyente</strong><span>Entre España y García Moreno</span></p>
-            <p><strong>Av. Lizarzaburu</strong><span>Av. Monseñor Leónidas Proaño</span></p>
-        </div>
-        <a class="footer-whatsapp" href="https://wa.me/593994835747">0994 835 747</a>
-
-    </footer>
-
-    <div class="footer-bottom">
-        <p>&copy; 2026 Nicolas Rodriguez. Todos los derechos reservados.</p>
-        </div>
-        
+    <p class="watermark">&copy; 2026 Nicolas Rodriguez. Todos los derechos reservados.</p>
 </body>
 
 </html>
