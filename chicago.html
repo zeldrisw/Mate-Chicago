@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Chicago English School</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <nav class="page-nav chicago-nav" aria-label="Navegación">
+        <a class="chicago-nav__brand" href="index.html" aria-label="Inicio">
+            <img src="assets/logo-ingles.jpeg" alt="Chicago English School">
+        </a>
+        <div class="chicago-nav__links">
+            <a href="chicago.html" aria-current="page">Chicago</a>
+            <a href="mate.html">MATE+</a>
+        </div>
+    </nav>
+    <svg xmlns="http://www.w3.org/2000/svg" class="svg-library"
+        aria-hidden="true">
+        <defs>
+            <symbol id="book" viewBox="0 0 32 32">
+                <path d="M16 7C11 3 5 4 2 5v22c5-2 10-1 14 2 4-3 9-4 14-2V5c-4-1-9-2-14 2v22" />
+            </symbol>
+            <symbol id="globe" viewBox="0 0 32 32">
+                <circle cx="16" cy="16" r="13" />
+                <ellipse cx="16" cy="16" rx="6" ry="13" />
+                <path d="M3 16h26M5 9h22M5 23h22" />
+            </symbol>
+            <symbol id="plane" viewBox="0 0 32 32">
+                <path d="m3 12 26-9-9 26-6-11-11-6Zm11 6L29 3M9 23l-5 5" />
+            </symbol>
+            <symbol id="chart" viewBox="0 0 32 32">
+                <path d="M3 29h26M5 25V15h5v10Zm9 0V9h5v16Zm9 0V3h5v22Z" />
+            </symbol>
+            <symbol id="calc" viewBox="0 0 32 32">
+                <rect x="6" y="2" width="20" height="28" rx="2" />
+                <path d="M9 6h14v6H9ZM10 17h2m4 0h2m4 0h1M10 22h2m4 0h2m4 0h1M10 26h2m4 0h2m4 0h1" />
+            </symbol>
+            <symbol id="flask" viewBox="0 0 32 32">
+                <path d="M11 3h10m-8 0v10L3 27q-1 3 3 3h20q4 0 3-3L19 13V3M8 21h16" />
+            </symbol>
+            <symbol id="atom" viewBox="0 0 32 32">
+                <ellipse cx="16" cy="16" rx="14" ry="5" />
+                <ellipse cx="16" cy="16" rx="14" ry="5" transform="rotate(60 16 16)" />
+                <ellipse cx="16" cy="16" rx="14" ry="5" transform="rotate(120 16 16)" />
+                <circle cx="16" cy="16" r="2" />
+            </symbol>
+            <symbol id="doc" viewBox="0 0 32 32">
+                <path d="M7 2h18v28H7ZM10 6h12v5H10Zm0 10h12m-12 5h12m-12 5h8" />
+            </symbol>
+            <symbol id="pin" viewBox="0 0 32 32">
+                <path d="M16 29S5 18 5 12a11 11 0 0 1 22 0c0 6-11 17-11 17Z" />
+                <circle cx="16" cy="12" r="4" />
+                <path d="M9 27q-8 4 7 4t7-4" />
+            </symbol>
+            <symbol id="chat" viewBox="0 0 32 32">
+                <path d="M6 26 2 30l2-9a14 14 0 1 1 2 5Z" />
+                <path d="m11 8-3 3q2 11 12 13l3-4-5-3-2 3q-4-2-5-6l2-2Z" />
+            </symbol>
+            <symbol id="people" viewBox="0 0 32 32">
+                <circle cx="16" cy="8" r="5" />
+                <path
+                    d="M7 30V21a9 9 0 0 1 18 0v9M11 20v10m10-10v10M3 14a4 4 0 1 1 4-6M2 28V19m28 9v-9M25 8a4 4 0 1 1 4 6" />
+            </symbol>
+        </defs>
+    </svg>
+    <main class="poster chicago">
+        <section class="chicago-carousel" aria-label="Conoce Chicago Kids" aria-roledescription="carrusel">
+            <div class="chicago-carousel__slides">
+                <div class="chicago-carousel__slide is-active" role="group" aria-roledescription="diapositiva"
+                    aria-label="1 de 2">
+                    <img src="assets/chicago-kids-banner.jpeg"
+                        alt="Chicago Kids: inglés para niños de 5 a 12 años">
+                </div>
+                <div class="chicago-carousel__slide" role="group" aria-roledescription="diapositiva"
+                    aria-label="2 de 2" aria-hidden="true">
+                    <img src="assets/chicago-students-banner.jpeg"
+                        alt="Estudiantes de Chicago Kids aprendiendo inglés de forma divertida">
+                </div>
+            </div>
+            <button class="chicago-carousel__arrow chicago-carousel__arrow--prev" type="button"
+                aria-label="Mostrar banner anterior">‹</button>
+            <button class="chicago-carousel__arrow chicago-carousel__arrow--next" type="button"
+                aria-label="Mostrar banner siguiente">›</button>
+            <div class="chicago-carousel__dots" aria-label="Elegir banner">
+                <button class="chicago-carousel__dot is-active" type="button" aria-label="Mostrar banner 1"
+                    aria-pressed="true" data-slide="0"></button>
+                <button class="chicago-carousel__dot" type="button" aria-label="Mostrar banner 2"
+                    aria-pressed="false" data-slide="1"></button>
+            </div>
+        </section>
+        <section class="levels">
+            <h2><em>AVANZA</em> PASO A PASO</h2>
+            <p>BÁSICO · INTERMEDIO · AVANZADO</p>
+            <div class="level-grid">
+                <div class="level"><b>A1</b><svg class="icon" aria-hidden="true">
+                        <use href="#book" />
+                    </svg><small>BÁSICO</small></div>
+                <div class="level"><b>A2</b><svg class="icon" aria-hidden="true">
+                        <use href="#book" />
+                    </svg><small>BÁSICO</small></div>
+                <div class="level"><b>B1</b><svg class="icon" aria-hidden="true">
+                        <use href="#chart" />
+                    </svg><small>INTERMEDIO</small></div>
+                <div class="level"><b>B2</b><svg class="icon" aria-hidden="true">
+                        <use href="#chart" />
+                    </svg><small>INTERMEDIO</small></div>
+                <div class="level"><b>C1</b><svg class="icon" aria-hidden="true">
+                        <use href="#chart" />
+                    </svg><small>AVANZADO</small></div>
+            </div>
+        </section>
+        <section class="program">
+            <h2>UN PROGRAMA <em>PARA TI</em></h2>
+            <div class="program-grid">
+                <div><svg class="icon" aria-hidden="true">
+                        <use href="#people" />
+                    </svg><b>NIÑOS</b></div>
+                <div><svg class="icon" aria-hidden="true">
+                        <use href="#people" />
+                    </svg><b>ADOLESCENTES</b></div>
+                <div><svg class="icon" aria-hidden="true">
+                        <use href="#people" />
+                    </svg><b>ADULTOS</b></div>
+                <div><svg class="icon" aria-hidden="true">
+                        <use href="#plane" />
+                    </svg><b>VIAJEROS</b></div>
+                <div><svg class="icon" aria-hidden="true">
+                        <use href="#people" />
+                    </svg><b>NEGOCIOS</b></div>
+            </div>
+        </section>
+        <section class="certificate">
+            <div>
+                <h2>CERTIFÍCATE<br><mark>INTERNACIONALMENTE</mark></h2>
+                <p>El inglés te lleva más lejos.<br>Certifica tus conocimientos y abre<br>nuevas oportunidades en el
+                    mundo.</p>
+            </div><img src="assets/pasaporte.png" alt="Pasaporte y avión">
+        </section>
+        <section class="kids-banner">
+            <img src="assets/chicago-kids-banner.jpeg" alt="Inglés para niños de 5 a 12 años en Chicago Kids">
+        </section>
+        <section class="kids-question">
+            <div>
+                <p>¿Quieres que tu hijo<br>domine el inglés?</p><img src="assets/logo-ingles2.png" alt="Chicago Kids">
+            </div><img class="class-photo" src="assets/niños.png" alt="Niños aprendiendo en clase">
+        </section>
+        <section class="contact">
+            <h2>EMPIEZA <em>HOY</em></h2>
+            <p>Estamos listos para ayudarte a alcanzar tus metas.</p>
+            <div class="contact-row"><a class="whatsapp" href="https://wa.me/593994835747"><svg class="icon"
+                        aria-hidden="true">
+                        <use href="#chat" />
+                    </svg><span>Contáctanos:<br><b>0994 835 747</b></span></a><img src="assets/logo-ingles.jpeg"
+                    alt="Chicago English School"><img class="kids-logo" src="assets/logo-ingles2.png"
+                    alt="Chicago Kids"></div>
+        </section>
+        <footer>
+            <div><svg class="icon" aria-hidden="true">
+                    <use href="#pin" />
+                </svg>
+                <p>Primera constituyente entre<br>España y García Moreno</p>
+            </div>
+            <div><svg class="icon" aria-hidden="true">
+                    <use href="#pin" />
+                </svg>
+                <p>Av. Lizarzaburu y<br>Av. Monseñor Leónidas Proaño</p>
+            </div>
+        </footer>
+    </main>
+    <script>
+        const carousel = document.querySelector(".chicago-carousel");
+        const slides = [...carousel.querySelectorAll(".chicago-carousel__slide")];
+        const dots = [...carousel.querySelectorAll(".chicago-carousel__dot")];
+        const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+        let activeSlide = 0;
+        let autoplay;
+
+        function showSlide(index) {
+            activeSlide = (index + slides.length) % slides.length;
+            slides.forEach((slide, position) => {
+                const isActive = position === activeSlide;
+                slide.classList.toggle("is-active", isActive);
+                slide.setAttribute("aria-hidden", String(!isActive));
+                dots[position].classList.toggle("is-active", isActive);
+                dots[position].setAttribute("aria-pressed", String(isActive));
+            });
+        }
+
+        function startAutoplay() {
+            window.clearInterval(autoplay);
+            if (!reducedMotion.matches && !document.hidden && !carousel.matches(":hover")) {
+                autoplay = window.setInterval(() => showSlide(activeSlide + 1), 6000);
+            }
+        }
+
+        carousel.querySelector(".chicago-carousel__arrow--prev")
+            .addEventListener("click", () => { showSlide(activeSlide - 1); startAutoplay(); });
+        carousel.querySelector(".chicago-carousel__arrow--next")
+            .addEventListener("click", () => { showSlide(activeSlide + 1); startAutoplay(); });
+        dots.forEach((dot) => dot.addEventListener("click", () => {
+            showSlide(Number(dot.dataset.slide));
+            startAutoplay();
+        }));
+        carousel.addEventListener("mouseenter", () => window.clearInterval(autoplay));
+        carousel.addEventListener("mouseleave", startAutoplay);
+        document.addEventListener("visibilitychange", startAutoplay);
+        reducedMotion.addEventListener("change", startAutoplay);
+        startAutoplay();
+    </script>
+</body>
+
+</html>
