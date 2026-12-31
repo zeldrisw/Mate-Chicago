@@ -18,11 +18,7 @@ body {
     position: relative;
     margin: 0;
     min-height: 100vh;
-    background-color: #fdfdff;
-    background-image: url("assets/Patron_gris.png");
-    background-repeat: repeat;
-    background-position: top left;
-    background-size: 768px 768px;
+    background: #fdfdff url("Patron_gris.png?v=20261231") repeat top left / 768px 768px;
 }
 
 a {
